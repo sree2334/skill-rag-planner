@@ -1,0 +1,26 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e ".[dev,sim]"
+      - name: Lint
+        run: ruff check src tests scripts
+      - name: Fetch UR5e model
+        run: bash scripts/fetch_assets.sh
+      - name: Unit tests
+        run: pytest -q
+        env:
+          SKILLRAG_MENAGERIE: ${{ github.workspace }}/.cache/mujoco_menagerie
+      - name: Retrieval eval (BM25 + hashing embedder, no downloads)
+        run: skillrag retrieval-eval --split heldout --out /tmp/results
+      - name: End-to-end pipeline with the oracle planner
+        run: skillrag plan-eval --llm oracle --configs gold,bm25+expand@5 --limit 28 --out /tmp/results

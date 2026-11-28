@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.cache/
+.venv/
+.pytest_cache/
+.ruff_cache/
+results/plan_*/
+*.mp4
+!docs/img/*.mp4
+.DS_Store

@@ -1,0 +1,226 @@
+{
+  "full": {
+    "success": 1.0,
+    "success_ci": [
+      1.0,
+      1.0
+    ],
+    "first_try": 1.0,
+    "mean_repairs": 0.0,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 6844.785714285715,
+    "seconds": 0.0008638021160537944,
+    "by_family": {
+      "bin": 1.0,
+      "button": 1.0,
+      "clean": 1.0,
+      "drawer_store": 1.0,
+      "fetch_drawer": 1.0,
+      "from_human": 1.0,
+      "inspect": 1.0,
+      "peg": 1.0,
+      "pour": 1.0,
+      "scan_box": 1.0,
+      "serve": 1.0,
+      "stack": 1.0,
+      "swap_peg": 1.0,
+      "tower": 1.0
+    }
+  },
+  "gold": {
+    "success": 1.0,
+    "success_ci": [
+      1.0,
+      1.0
+    ],
+    "first_try": 1.0,
+    "mean_repairs": 0.0,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 1559.9017857142858,
+    "seconds": 0.00021911582142308816,
+    "by_family": {
+      "bin": 1.0,
+      "button": 1.0,
+      "clean": 1.0,
+      "drawer_store": 1.0,
+      "fetch_drawer": 1.0,
+      "from_human": 1.0,
+      "inspect": 1.0,
+      "peg": 1.0,
+      "pour": 1.0,
+      "scan_box": 1.0,
+      "serve": 1.0,
+      "stack": 1.0,
+      "swap_peg": 1.0,
+      "tower": 1.0
+    }
+  },
+  "random@5": {
+    "success": 0.0,
+    "success_ci": [
+      0.0,
+      0.0
+    ],
+    "first_try": 0.0,
+    "mean_repairs": 2.0,
+    "plan_len_ratio": 0.0,
+    "prompt_chars": 1854.4375,
+    "seconds": 0.00023854309821607394,
+    "by_family": {
+      "bin": 0.0,
+      "button": 0.0,
+      "clean": 0.0,
+      "drawer_store": 0.0,
+      "fetch_drawer": 0.0,
+      "from_human": 0.0,
+      "inspect": 0.0,
+      "peg": 0.0,
+      "pour": 0.0,
+      "scan_box": 0.0,
+      "serve": 0.0,
+      "stack": 0.0,
+      "swap_peg": 0.0,
+      "tower": 0.0
+    }
+  },
+  "bm25@5": {
+    "success": 0.26785714285714285,
+    "success_ci": [
+      0.1875,
+      0.3482142857142857
+    ],
+    "first_try": 0.26785714285714285,
+    "mean_repairs": 1.4642857142857142,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 1952.732142857143,
+    "seconds": 0.00030427566965686637,
+    "by_family": {
+      "bin": 0.25,
+      "button": 0.0,
+      "clean": 0.375,
+      "drawer_store": 0.0,
+      "fetch_drawer": 0.25,
+      "from_human": 0.375,
+      "inspect": 0.25,
+      "peg": 0.375,
+      "pour": 0.0,
+      "scan_box": 0.0,
+      "serve": 0.0,
+      "stack": 0.875,
+      "swap_peg": 0.0,
+      "tower": 1.0
+    }
+  },
+  "hybrid@5": {
+    "success": 0.125,
+    "success_ci": [
+      0.07142857142857142,
+      0.1875
+    ],
+    "first_try": 0.125,
+    "mean_repairs": 1.75,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 1946.205357142857,
+    "seconds": 0.00025031175894087355,
+    "by_family": {
+      "bin": 0.25,
+      "button": 0.0,
+      "clean": 0.25,
+      "drawer_store": 0.0,
+      "fetch_drawer": 0.25,
+      "from_human": 0.125,
+      "inspect": 0.0,
+      "peg": 0.375,
+      "pour": 0.0,
+      "scan_box": 0.0,
+      "serve": 0.0,
+      "stack": 0.375,
+      "swap_peg": 0.0,
+      "tower": 0.125
+    }
+  },
+  "bm25+expand@5": {
+    "success": 0.6785714285714286,
+    "success_ci": [
+      0.5892857142857143,
+      0.7678571428571429
+    ],
+    "first_try": 0.6785714285714286,
+    "mean_repairs": 0.6428571428571429,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 2102.3125,
+    "seconds": 0.00027062609821168086,
+    "by_family": {
+      "bin": 0.5,
+      "button": 1.0,
+      "clean": 1.0,
+      "drawer_store": 0.625,
+      "fetch_drawer": 0.25,
+      "from_human": 0.75,
+      "inspect": 1.0,
+      "peg": 1.0,
+      "pour": 1.0,
+      "scan_box": 0.375,
+      "serve": 0.0,
+      "stack": 1.0,
+      "swap_peg": 0.0,
+      "tower": 1.0
+    }
+  },
+  "hybrid+expand@5": {
+    "success": 0.6428571428571429,
+    "success_ci": [
+      0.5535714285714286,
+      0.7232142857142857
+    ],
+    "first_try": 0.6428571428571429,
+    "mean_repairs": 0.7142857142857143,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 2121.9464285714284,
+    "seconds": 0.0002963139196460978,
+    "by_family": {
+      "bin": 0.5,
+      "button": 1.0,
+      "clean": 1.0,
+      "drawer_store": 0.75,
+      "fetch_drawer": 0.25,
+      "from_human": 0.625,
+      "inspect": 1.0,
+      "peg": 1.0,
+      "pour": 1.0,
+      "scan_box": 0.75,
+      "serve": 0.0,
+      "stack": 0.75,
+      "swap_peg": 0.0,
+      "tower": 0.375
+    }
+  },
+  "bm25+expand@8": {
+    "success": 0.8303571428571429,
+    "success_ci": [
+      0.7589285714285714,
+      0.8928571428571429
+    ],
+    "first_try": 0.8303571428571429,
+    "mean_repairs": 0.3392857142857143,
+    "plan_len_ratio": 1.0,
+    "prompt_chars": 2674.75,
+    "seconds": 0.000342579946421649,
+    "by_family": {
+      "bin": 1.0,
+      "button": 1.0,
+      "clean": 1.0,
+      "drawer_store": 1.0,
+      "fetch_drawer": 0.25,
+      "from_human": 1.0,
+      "inspect": 1.0,
+      "peg": 1.0,
+      "pour": 1.0,
+      "scan_box": 1.0,
+      "serve": 0.0,
+      "stack": 1.0,
+      "swap_peg": 0.375,
+      "tower": 1.0
+    }
+  }
+}
